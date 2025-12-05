@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+  <!-- Background - transparent -->
+  <rect width="1200" height="300" fill="transparent"/>
+
+  <!-- Cloud 1 - Large fluffy with many bumps -->
+  <path d="M 40,110 Q 55,75 75,68 Q 90,63 105,78 Q 120,65 135,75 Q 148,62 162,75 Q 175,63 190,82 Q 205,70 225,85 Q 240,75 260,95 Q 280,105 285,130 Q 280,155 260,168 Q 235,175 205,172 Q 180,175 155,175 Q 130,177 105,173 Q 80,170 60,155 Q 35,145 40,110 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 2 - Elongated with many ripples -->
+  <path d="M 310,100 Q 330,80 350,75 Q 365,70 375,82 Q 388,72 405,85 Q 420,75 435,88 Q 450,78 465,95 Q 480,85 500,105 Q 515,120 500,140 Q 480,158 450,162 Q 420,167 385,165 Q 355,167 325,160 Q 310,150 310,100 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 3 - Narrow with vertical bumps -->
+  <path d="M 750,50 Q 760,35 772,32 Q 782,30 788,42 Q 798,35 810,48 Q 818,38 828,55 Q 832,72 825,95 Q 820,115 810,128 Q 798,135 785,132 Q 775,140 765,125 Q 755,105 750,50 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 4 - Extra large with many protrusions -->
+  <path d="M 920,75 Q 940,50 960,45 Q 975,42 990,60 Q 1005,48 1025,65 Q 1040,55 1055,75 Q 1070,63 1090,80 Q 1105,72 1125,95 Q 1145,85 1165,110 Q 1180,128 1190,155 Q 1185,180 1165,188 Q 1140,195 1110,190 Q 1085,195 1055,190 Q 1030,195 1000,188 Q 975,192 950,180 Q 925,172 910,155 Q 905,120 920,75 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 5 - Very flat with bumpy edges -->
+  <path d="M 130,145 Q 155,135 180,132 Q 200,130 220,140 Q 240,135 260,145 Q 275,150 285,162 Q 280,175 260,180 Q 235,185 210,182 Q 185,185 160,183 Q 135,185 115,178 Q 105,165 130,145 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 6 - Tiny with many small curves -->
+  <path d="M 520,180 Q 535,170 550,167 Q 560,166 570,175 Q 580,170 590,180 Q 598,190 590,205 Q 575,215 560,218 Q 545,216 535,210 Q 525,205 520,180 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 7 - Bumpy irregular surface -->
+  <path d="M 810,135 Q 835,115 860,110 Q 880,107 895,125 Q 915,115 935,135 Q 950,128 970,148 Q 985,140 1005,160 Q 1010,180 990,195 Q 965,205 935,205 Q 910,208 885,200 Q 860,210 835,200 Q 815,190 810,135 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 8 - Tall with rippled outline -->
+  <path d="M 1070,105 Q 1085,85 1100,80 Q 1112,77 1120,92 Q 1130,82 1145,100 Q 1158,90 1172,110 Q 1182,128 1182,155 Q 1175,178 1155,190 Q 1130,198 1105,195 Q 1085,202 1070,185 Q 1062,160 1065,130 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 9 - Long thin ribbon with wavy edges -->
+  <path d="M 190,25 Q 215,18 240,16 Q 260,15 280,25 Q 300,20 320,32 Q 338,28 350,42 Q 355,55 340,62 Q 315,68 290,68 Q 265,70 240,65 Q 215,68 195,60 Q 180,50 190,25 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 10 - Compact with many small bumps -->
+  <path d="M 600,90 Q 625,68 650,62 Q 670,58 685,78 Q 705,65 725,88 Q 740,78 760,100 Q 775,115 770,140 Q 760,165 735,172 Q 705,175 675,170 Q 650,173 630,162 Q 610,150 600,90 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 11 - Lumpy with protruding bumps -->
+  <path d="M 370,145 Q 395,120 420,115 Q 440,112 455,130 Q 470,118 490,140 Q 510,130 530,155 Q 545,170 540,195 Q 530,215 505,220 Q 480,222 455,218 Q 430,223 405,215 Q 385,205 370,145 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 12 - Very long thin with undulating surface -->
+  <path d="M 1100,190 Q 1130,178 1160,175 Q 1185,173 1205,185 Q 1220,193 1230,210 Q 1225,230 1205,240 Q 1175,248 1150,246 Q 1120,250 1095,242 Q 1080,232 1085,215 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 13 - Vertical with many curves -->
+  <path d="M 50,220 Q 65,200 80,195 Q 92,192 100,205 Q 112,197 125,215 Q 135,205 148,230 Q 152,255 135,272 Q 112,285 85,282 Q 65,280 50,265 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 14 - Wide shallow with multiple bumps -->
+  <path d="M 650,210 Q 685,198 720,195 Q 750,193 775,208 Q 795,215 820,230 Q 810,250 780,260 Q 745,268 715,265 Q 680,268 655,255 Q 635,240 650,210 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cloud 15 - Medium with bumpy porous texture -->
+  <path d="M 430,70 Q 455,50 480,47 Q 500,45 515,65 Q 530,55 550,75 Q 560,68 575,85 Q 580,105 565,125 Q 545,140 520,140 Q 495,142 475,135 Q 450,138 435,125 Q 425,100 430,70 Z" 
+        fill="#e3f2fd" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
